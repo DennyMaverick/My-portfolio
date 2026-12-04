@@ -3642,11 +3642,11 @@ body {
   color: #fff;
 }
 .body--dark::-moz-selection {
-  background-color: #4e1100;
+  background-color: #164254;
   color: #fff;
 }
 .body--dark::selection {
-  background-color: #4e1100;
+  background-color: #164254;
   color: #fff;
 }
 
