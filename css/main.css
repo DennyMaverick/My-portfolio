@@ -1939,8 +1939,8 @@
   border: 0.75px solid #bbbbcc;
 }
 .progress-bar__item--dark:hover {
-  -webkit-box-shadow: 0 0 15px #4e1100;
-          box-shadow: 0 0 15px #4e1100;
+  -webkit-box-shadow: 0 0 15px #fff;
+          box-shadow: 0 0 15px #fff;
 }
 .progress-bar__item--dark {
   border: 0.75px solid #fff;
