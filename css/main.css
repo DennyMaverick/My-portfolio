@@ -3347,6 +3347,7 @@
 .reviews__info {
   padding: 25px;
   border-radius: 10px;
+  margin: 15px;
   -webkit-box-shadow: 0 0 10px #2B2B2D;
           box-shadow: 0 0 10px #2B2B2D;
 }
@@ -3478,10 +3479,16 @@
   color: #2B2B2D;
 }
 .reviews__design-dev-title-link--light:hover {
-  color: #6ec171;
+  color: #0671f3;
 }
 .reviews__design-dev-title-link--dark:hover {
   color: #189aa3;
+}
+.reviews__rustore-logo {
+  width: 30px;
+  height: 30px;
+  margin-left: 15px;
+  margin-right: 7px;
 }
 
 @-webkit-keyframes rotate-circle {
@@ -3521,6 +3528,55 @@
   opacity: 1;
   visibility: visible;
 }
+.reviews__swiper {
+  overflow: hidden;
+}
+.reviews__swiper .swiper-slide {
+  -webkit-filter: blur(calc(var(--slide-distance, 0) * 7px));
+          filter: blur(calc(var(--slide-distance, 0) * 7px));
+  opacity: calc(1 - var(--slide-distance, 0) * 0.35);
+  -webkit-transform: scale(calc(1 - var(--slide-distance, 0) * 0.05));
+      -ms-transform: scale(calc(1 - var(--slide-distance, 0) * 0.05));
+          transform: scale(calc(1 - var(--slide-distance, 0) * 0.05));
+  -webkit-transition-property: opacity, -webkit-filter, -webkit-transform;
+  transition-property: opacity, -webkit-filter, -webkit-transform;
+  transition-property: filter, opacity, transform;
+  transition-property: filter, opacity, transform, -webkit-filter, -webkit-transform;
+  will-change: filter, opacity, transform;
+}
+
+.reviews__pagination {
+  position: relative !important;
+  bottom: auto !important;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+.reviews__pagination .swiper-pagination-bullet {
+  cursor: pointer;
+  width: 8px;
+  height: 8px;
+  margin: 0 !important;
+  background-color: #888;
+  opacity: 0.45;
+  -webkit-transition: width 0.3s ease, opacity 0.3s ease, background-color 0.3s ease;
+  transition: width 0.3s ease, opacity 0.3s ease, background-color 0.3s ease;
+  border-radius: 10px;
+}
+.reviews__pagination .swiper-pagination-bullet-active {
+  width: 24px;
+  background-color: #46acb4 !important;
+  opacity: 1;
+}
+
 .is-active {
   opacity: 1;
   -webkit-transform: translateX(0);
@@ -4082,17 +4138,18 @@ img {
             flex-direction: column;
   }
   .reviews__title {
-    font-size: 1.7rem;
+    font-size: 1.5rem;
     margin-bottom: 10px;
   }
   .reviews__description {
-    font-size: 1.7rem;
+    font-size: 1.5rem;
   }
   .reviews__devider-vk {
     display: none;
     font-size: 1.7rem;
   }
   .reviews__text-description {
+    font-size: 1.4rem;
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
         -ms-flex-direction: column;
